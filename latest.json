@@ -4,11 +4,12 @@
   "minimumVersion": "2.7.1",
   "releaseDate": "2026-12-12",
   "mandatory": false,
-  "message": "Primera versión del sistema de actualizaciones.",
+  "message": "Primera distribución oficial con firma NICE2PARKU.",
   "android": {
     "version": "2.7.1",
-    "downloadUrl": "",
-    "build": ""
+    "downloadUrl": "https://github.com/barberbusto77-hub/Nice2ParkU-Updates/releases/download/android-v1.0/N2PU.1.0.apk",
+    "sha256": "8cfd26451a72f4e8bf959cc4956798752605d9770624ebe6402552141ed72b2e",
+    "build": "android-v1.0"
   },
   "ios": {
     "version": "2.7.1",
